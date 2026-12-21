@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0E2036"/>
+  <rect x="68" y="100" width="6" height="26" fill="#C4A05C"/>
+  <text x="92" y="121" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" letter-spacing="4" fill="#C4A05C">GUIDE 020</text>
+  <text x="68" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="78" fill="#F5F1E8">thirty rolls of tape,</text>
+  <text x="68" y="366" font-family="Georgia, 'Times New Roman', serif" font-size="78" fill="#F5F1E8">no pins</text>
+  <text x="68" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-style="italic" fill="#C4A05C">at all.</text>
+  <text x="68" y="625" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#F5F1E8">smart purchses</text>
+  <rect x="0" y="667" width="1200" height="8" fill="#C4A05C"/>
+</svg>
